@@ -159,7 +159,7 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 ## Screenshots
 
 Add screenshots before submission:
-1. Main page showing this application's local products.
+1. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase.png
 2. Main page showing products retrieved from the partner API.
 3. CRUD operation (create/edit/delete).
 4. Partner connected status.
