@@ -186,3 +186,4 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 - [x] Confirm both apps display each other's products.
 - [x] Add screenshots of local and external product sections.
 - [x] Keep both applications running through final grading.
+> **Note:** Partner API integration is temporarily unavailable at the time of submission because the colleague's service has not been deployed yet. `PARTNER_API_URL` is currently set to a placeholder (`https://example.com`). Local catalog and all CRUD operations work properly, and the UI handles partner unavailability gracefully.
