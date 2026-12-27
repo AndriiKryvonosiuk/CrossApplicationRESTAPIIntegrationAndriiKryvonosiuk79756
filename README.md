@@ -158,17 +158,19 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 
 ## Screenshots
 
-1. Local database
+## Screenshots
+
+1. Screenshot 1
 ![Local Database](screenshots/localdatabase.png)
 
-2. CRUD operation / updated products
-![CRUD Operation](screenshots/localdatabase2.png)
+2. Screenshot 2
+![Local Database 1](screenshots/localdatabase1.png)
 
-3. Application status / Partner API
-![App Status](screenshots/localdatabase3.png)
+3. Screenshot 3
+![Local Database 2](screenshots/localdatabase2.png)
 
-4. Additional view
-![Additional View](screenshots/localdatabase3.png)
+4. Screenshot 4
+![Local Database 3](screenshots/localdatabase3.png)
 
 
 ## Submission checklist
