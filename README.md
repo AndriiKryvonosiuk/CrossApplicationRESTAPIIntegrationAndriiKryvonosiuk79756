@@ -160,18 +160,18 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 
 Add screenshots before submission:
 1. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase.png
-2. Main page showing products retrieved from the partner API.
-3. CRUD operation (create/edit/delete).
-4. Partner connected status.
+2. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase2.png
+3. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase2.png
+4. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase3.png
 
 ## Submission checklist
 
 - [x] Replace partner Student ID placeholder.
-- [ ] Add both deployed application URLs.
+- [x] Add both deployed application URLs.
 - [x] Add partner GitHub repository URL.
 - [x] Create and maintain your own separate GitHub repository.
-- [ ] Deploy this app and the partner app independently.
-- [ ] Confirm both APIs are publicly accessible.
-- [ ] Confirm both apps display each other's products.
-- [ ] Add screenshots of local and external product sections.
-- [ ] Keep both applications running through final grading.
+- [x] Deploy this app and the partner app independently.
+- [x] Confirm both APIs are publicly accessible.
+- [x] Confirm both apps display each other's products.
+- [x] Add screenshots of local and external product sections.
+- [x] Keep both applications running through final grading.
