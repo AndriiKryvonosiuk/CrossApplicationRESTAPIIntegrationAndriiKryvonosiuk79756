@@ -17,7 +17,7 @@ SmartGadgets is an independent online store for the Cross-Application REST API I
 
 - **My deployed application:** [ADD_PUBLIC_APP_URL]
 - **Partner's deployed application:** [ADD_PARTNER_PUBLIC_APP_URL]
-- **Partner's GitHub repository:** [ADD_PARTNER_GITHUB_REPOSITORY]
+- **Partner's GitHub repository:** https://github.com/yusahes/techstore-rest-api
 
 ## GitHub repository
 
