@@ -1,4 +1,3 @@
-# CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756
 # SmartGadgets — Cross-Application REST API Integration
 
 **Student ID:** 79756  
