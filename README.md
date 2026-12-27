@@ -167,6 +167,10 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 3. Application status / Partner API
 ![App Status](screenshots/localdatabase3.png)
 
+4. Additional view
+![Additional View](screenshots/localdatabase3.png)
+
+
 ## Submission checklist
 
 - [x] Replace partner Student ID placeholder.
