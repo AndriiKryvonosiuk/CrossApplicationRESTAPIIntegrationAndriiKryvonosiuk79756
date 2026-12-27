@@ -160,7 +160,7 @@ The partner must deploy their own application and set their `PARTNER_API_URL` to
 
 Add screenshots before submission:
 1. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase.png
-2. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase2.png
+2. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase1.png
 3. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase2.png
 4. https://github.com/AndriiKryvonosiuk/CrossApplicationRESTAPIIntegrationAndriiKryvonosiuk79756/blob/main/screenshots/localdatabase3.png
 
